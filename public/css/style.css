@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+header {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.search-section {
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    border: 1px solid #999;
+    width: 250px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.weather-display {
+    background: #e8e8e8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #999;
+    display: none;
+}
+
+.weather-display.active {
+    display: block;
+}
+
+.weather-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.weather-item {
+    background: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    min-width: 150px;
+}
+
+.weather-item h3 {
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.weather-item p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#map {
+    height: 350px;
+    border: 1px solid #999;
+    margin-bottom: 20px;
+    display: none;
+}
+
+#map.active {
+    display: block;
+}
+
+.favorites-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+}
+
+#favoritesList {
+    margin-top: 10px;
+}
+
+.favorite-item {
+    background: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.favorite-item span {
+    font-weight: bold;
+}
+
+.subscription-section {
+    background: #fafafa;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.subscription-section input {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .weather-info {
+        flex-direction: column;
+    }
+}
